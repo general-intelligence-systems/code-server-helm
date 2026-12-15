@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   code-server:
   - apiVersion: v2
+    appVersion: 4.150.0
+    created: "2026-12-15T00:01:09.705939169Z"
+    description: A Helm chart for coder/code-server
+    digest: de6f75828bd774b6c606c45ad4301753e1c15dfba2c9c4a86293ad1ce9df6c2c
+    name: code-server
+    type: application
+    urls:
+    - https://github.com/general-intelligence-systems/code-server-helm/releases/download/code-server-3.62.0/code-server-3.62.0.tgz
+    version: 3.62.0
+  - apiVersion: v2
     appVersion: 4.146.0
     created: "2026-11-23T16:57:32.382848127Z"
     description: A Helm chart for coder/code-server
@@ -231,4 +241,4 @@ entries:
     urls:
     - https://github.com/general-intelligence-systems/code-server-helm/releases/download/code-server-3.33.0/code-server-3.33.0.tgz
     version: 3.33.0
-generated: "2026-11-23T16:57:32.383268384Z"
+generated: "2026-12-15T00:01:09.706294298Z"
